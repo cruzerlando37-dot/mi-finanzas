@@ -1,0 +1,29 @@
+# Mi Finanzas 2.0 — PWA
+
+Aplicación web instalable desde Chrome en Android. Está en español, usa USD, modo oscuro y entrada manual. No incluye metas de ahorro.
+
+## Archivos
+- `index.html`: aplicación completa.
+- `manifest.webmanifest`: identidad y configuración instalable.
+- `sw.js`: caché para funcionamiento básico sin conexión después de la primera visita.
+- `icon.svg`: icono.
+
+## Cómo instalar desde tu Android
+1. Publica estos archivos en un sitio HTTPS (por ejemplo, un hosting estático).
+2. Abre la dirección HTTPS en Chrome para Android.
+3. Pulsa **Instalar** si aparece el aviso; si no, abre el menú ⋮ y elige **Instalar aplicación** o **Agregar a pantalla principal**.
+4. Abre Mi Finanzas desde el icono de tu pantalla.
+
+Importante: abrir `index.html` directamente desde Descargas no instala una PWA. Para instalarla y habilitar el modo sin conexión necesita una dirección HTTPS.
+
+## Funciones
+- Panel con patrimonio estimado, activos, deudas, ingresos y gastos.
+- Registro manual de movimientos.
+- Presupuestos por categoría.
+- Cuentas y saldos.
+- Deudas/tarjetas con interés y pago previsto.
+- Inversiones con monto invertido y valor actual.
+- Exportación de respaldo JSON, importación y CSV de movimientos.
+
+## Privacidad y límites
+Los datos se guardan localmente en el navegador de ese dispositivo. No hay cuentas de usuario ni sincronización bancaria. Exporta respaldos periódicamente. Borrar los datos del navegador puede eliminar la información. El resumen de ingresos y gastos es acumulado; los presupuestos comparan contra todos los movimientos registrados, no solo el mes actual.
